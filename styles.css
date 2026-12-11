@@ -265,16 +265,16 @@ table {
 
 /* Larguras das colunas (10 colunas) */
 /* 1=Node 2=Cidade 3=Programa 4=Descricao 5=Acoes 6=Responsavel 7=Data 8=Comentarios 9=Evidencias 10=Status */
-th:nth-child(1) { width: 6%; }
+th:nth-child(1) { width: 5%; }
 th:nth-child(2) { width: 8%; }
 th:nth-child(3) { width: 7%; }
-th:nth-child(4) { width: 20%; }
-th:nth-child(5) { width: 15%; }
+th:nth-child(4) { width: 19%; }
+th:nth-child(5) { width: 14%; }
 th:nth-child(6) { width: 9%; }
 th:nth-child(7) { width: 9%; }
-th:nth-child(8) { width: 13%; }
+th:nth-child(8) { width: 12%; }
 th:nth-child(9) { width: 7%; }
-th:nth-child(10) { width: 6%; }
+th:nth-child(10) { width: 10%; }
 
 td:nth-child(5) { text-align: center; }
 td:nth-child(6) { text-align: center; }
@@ -309,7 +309,7 @@ thead {
 }
 
 th {
-    padding: 0.85rem 1rem;
+    padding: 0.85rem 0.5rem;
     text-align: left;
     font-size: 0.85rem;
     font-weight: 600;
@@ -318,7 +318,7 @@ th {
 }
 
 td {
-    padding: 0.75rem 1rem;
+    padding: 0.75rem 0.5rem;
     border-bottom: 1px solid #eee;
     font-size: 0.9rem;
     vertical-align: top;
@@ -341,9 +341,10 @@ tr:last-child td {
 /* Status badges */
 .status-badge {
     display: inline-block;
-    padding: 0.25rem 0.65rem;
+    white-space: nowrap;
+    padding: 0.25rem 0.5rem;
     border-radius: 20px;
-    font-size: 0.8rem;
+    font-size: 0.72rem;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.3px;
