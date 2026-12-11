@@ -268,13 +268,13 @@ table {
 th:nth-child(1) { width: 5%; }
 th:nth-child(2) { width: 8%; }
 th:nth-child(3) { width: 7%; }
-th:nth-child(4) { width: 19%; }
+th:nth-child(4) { width: 18%; }
 th:nth-child(5) { width: 14%; }
 th:nth-child(6) { width: 9%; }
 th:nth-child(7) { width: 9%; }
 th:nth-child(8) { width: 12%; }
 th:nth-child(9) { width: 7%; }
-th:nth-child(10) { width: 10%; }
+th:nth-child(10) { width: 11%; }
 
 td:nth-child(5) { text-align: center; }
 td:nth-child(6) { text-align: center; }
@@ -410,10 +410,13 @@ tr:last-child td {
 }
 
 .inline-select {
-    padding: 0.35rem 0.5rem;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 0.3rem 0.2rem;
     border: 1px solid #e0e0e0;
     border-radius: 4px;
-    font-size: 0.85rem;
+    font-size: 0.75rem;
     font-family: inherit;
     background: #fafafa;
     cursor: pointer;

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taxas de Conclusão por Base - EDSP</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="header-top">
+                <div>
+                    <h1>Auditorias EDSP</h1>
+                    <p class="subtitle">Taxas de Conclusão por Base</p>
+                </div>
+                <nav class="nav-menu">
+                    <a href="index.html" class="nav-link">Auditorias</a>
+                    <a href="dashboard.html" class="nav-link">Dashboard</a>
+                    <a href="taxas.html" class="nav-link active">Taxas</a>
+                </nav>
+            </div>
+            <div class="header-bottom">
+                <p class="author">@brunpaiv</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Contadores gerais -->
+        <section class="counters">
+            <div class="counter-card">
+                <span class="counter-value" id="total-bases">0</span>
+                <span class="counter-label">Bases</span>
+            </div>
+            <div class="counter-card counter-done">
+                <span class="counter-value" id="bases-100">0</span>
+                <span class="counter-label">Bases 100%</span>
+            </div>
+            <div class="counter-card counter-pending">
+                <span class="counter-value" id="bases-parcial">0</span>
+                <span class="counter-label">Em andamento</span>
+            </div>
+            <div class="counter-card counter-rate">
+                <span class="counter-value" id="taxa-geral">0%</span>
+                <span class="counter-label">Taxa Geral</span>
+            </div>
+        </section>
+
+        <!-- Filtro -->
+        <section class="filters">
+            <div class="filter-group">
+                <label for="filter-order">Ordenar por:</label>
+                <select id="filter-order">
+                    <option value="rate-desc">Maior taxa</option>
+                    <option value="rate-asc">Menor taxa</option>
+                    <option value="node">Nome da base</option>
+                    <option value="pending-desc">Mais pendentes</option>
+                </select>
+            </div>
+            <div class="filter-actions">
+                <button id="btn-export-taxas" class="btn btn-secondary">Exportar CSV</button>
+            </div>
+        </section>
+
+        <!-- Grafico de barras horizontais com taxa -->
+        <section class="chart-card" style="margin-bottom:1.25rem;">
+            <h3 class="chart-title">Taxa de Conclusão por Base (%)</h3>
+            <div class="chart-container" id="chart-taxa-container" style="height:auto; min-height:400px;">
+                <canvas id="chart-taxa"></canvas>
+            </div>
+        </section>
+
+        <!-- Tabela detalhada -->
+        <section class="table-container">
+            <h3 style="padding: 1.5rem 1rem 1rem; color: #232f3e;">Detalhamento por Base</h3>
+            <table id="taxas-table">
+                <thead>
+                    <tr>
+                        <th>Base</th>
+                        <th>Total de Itens</th>
+                        <th>Pendentes</th>
+                        <th>Concluídos</th>
+                        <th>Taxa de Conclusão</th>
+                    </tr>
+                </thead>
+                <tbody id="taxas-tbody">
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>EDSP Auditorias &mdash; Taxas atualizadas em <span id="last-update"></span></p>
+    </footer>
+
+    <script src="taxas.js"></script>
+</body>
+</html>
